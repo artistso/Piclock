@@ -1,0 +1,8 @@
+
+*(Replace with a real screenshot once you build it.)*
+
+---
+
+## The math
+
+**π-Time** maps one full day onto 2π:

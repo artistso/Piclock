@@ -1,0 +1,21 @@
+
+Two independent tickers keep the app cheap:
+
+- **Draw clock** — `withFrameNanos` drives 60 fps hand motion, but only
+  invalidates the `Canvas` draw phase. State is read *inside* the draw lambda,
+  never during composition.
+- **Text clock** — `delay(1000 - now % 1000)` snaps all text updates to the
+  exact second boundary, so the time display never drifts.
+
+The screen stays awake while the app is foregrounded via `LocalView.keepScreenOn`.
+
+---
+
+## Build
+
+Requirements: **Android Studio Ladybug+**, **AGP 8.7+**, **JDK 17**, **compileSdk 35**.
+
+```bash
+git clone https://github.com/<you>/pi-clock.git
+cd pi-clock
+./gradlew :app:assembleDebug

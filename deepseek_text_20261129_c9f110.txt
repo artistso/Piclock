@@ -1,0 +1,17 @@
+
+| Wall clock | π-Time  |
+| ---------- | ------- |
+| 00:00      | 0.0000π |
+| 06:00      | 0.5000π |
+| 12:00      | 1.0000π |
+| 18:00      | 1.5000π |
+| 23:59:59   | ≈2.0000π|
+
+**Radians** are simply `piUnits · π`, so noon reads exactly `π` rad.
+
+**The digit ring** indexes `PiDigits.DECIMALS[z.second]` — a second-boundary
+alignment that makes the decimal sequence a natural 60-step dial.
+
+---
+
+## Project structure
